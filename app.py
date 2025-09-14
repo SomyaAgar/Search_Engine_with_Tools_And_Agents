@@ -30,7 +30,7 @@ st.title("Chat And Search Now !!")
 """
 We are using 'Streamlit callback handler' to display the thoughts and actions of the agent in an interactive streamlit app.
 """
-st.secrets["GROQ_API_KEY"]
+# st.secrets["GROQ_API_KEY"]
 if "messages" not in st.session_state:
     st.session_state["messages"]=[
         {"role": "assistant","content":"Hi, I'm a chatbot who can search the web. How can I help you?" }
